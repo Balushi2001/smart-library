@@ -1,0 +1,16 @@
+{
+  "name": "smart-library-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "خادم Express بسيط لنظام المكتبة الذكية",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}
