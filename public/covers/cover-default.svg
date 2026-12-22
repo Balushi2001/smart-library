@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 280" width="200" height="280">
+  <defs>
+    <linearGradient id="bg-def" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e3a8a" />
+      <stop offset="55%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="spine-def" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="200" height="280" rx="14" fill="url(#bg-def)" />
+  <rect width="22" height="280" fill="url(#spine-def)" />
+  <rect x="20" y="18" width="162" height="244" rx="10" fill="none" stroke="#dbeafe" stroke-opacity="0.45" stroke-width="2" />
+  <circle cx="104" cy="110" r="44" fill="#eff6ff" fill-opacity="0.16" />
+  <rect x="82" y="84" width="44" height="52" rx="6" fill="none" stroke="#eff6ff" stroke-width="2.5" />
+  <line x1="92" y1="100" x2="116" y2="100" stroke="#eff6ff" stroke-width="2.2" />
+  <line x1="92" y1="112" x2="112" y2="112" stroke="#bfdbfe" stroke-width="2.2" />
+  <line x1="92" y1="124" x2="108" y2="124" stroke="#bfdbfe" stroke-width="2.2" />
+  <rect x="44" y="184" width="120" height="10" rx="5" fill="#eff6ff" fill-opacity="0.9" />
+  <rect x="64" y="204" width="80" height="7" rx="3.5" fill="#bfdbfe" fill-opacity="0.72" />
+  <rect x="76" y="220" width="56" height="6" rx="3" fill="#bfdbfe" fill-opacity="0.45" />
+</svg>

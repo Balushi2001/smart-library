@@ -1,0 +1,35 @@
+services:
+  - type: web
+    name: smart-library
+    runtime: node
+    plan: free
+    buildCommand: npm install --include=dev && npm --prefix server install && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: HOST
+        value: 0.0.0.0
+      - key: CORS_ORIGIN
+        value: https://smart-library-ul3i.onrender.com
+      - key: VITE_API_URL
+        value: ""
+      - key: JWT_SECRET
+        generateValue: true
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: DATABASE_URL
+        value: ./server/library.db
+      - key: UPLOADS_DIR
+        value: ./server/uploads
+      - key: SUPER_ADMIN_USERNAME
+        value: superadmin
+      - key: SUPER_ADMIN_PASSWORD
+        sync: false
+    # في حال الترقية إلى خطة مدفوعة على Render، يمكنك تفعيل القرص الدائم لحفظ SQLite والمرفقات عبر إعادة التشغيل:
+    # disk:
+    #   name: smart-library-data
+    #   mountPath: /var/data
+    #   sizeGB: 1
+    #   (مع ضبط DATABASE_URL=/var/data/library.db و UPLOADS_DIR=/var/data/uploads)

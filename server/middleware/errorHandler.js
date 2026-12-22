@@ -30,8 +30,14 @@ export function errorHandler(err, _req, res, _next) {
     console.error('[Server Error]:', err);
   }
 
-  return res.status(statusCode).json({
+  const payload = {
     success: false,
     message,
-  });
+  };
+
+  if (err.fieldErrors && typeof err.fieldErrors === 'object') {
+    payload.errors = err.fieldErrors;
+  }
+
+  return res.status(statusCode).json(payload);
 }

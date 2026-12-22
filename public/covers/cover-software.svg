@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 280" width="200" height="280">
+  <defs>
+    <linearGradient id="bg-soft" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="55%" stop-color="#0369a1" />
+      <stop offset="100%" stop-color="#0ea5e9" />
+    </linearGradient>
+    <linearGradient id="spine-soft" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#020617" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#020617" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="200" height="280" rx="14" fill="url(#bg-soft)" />
+  <rect width="22" height="280" fill="url(#spine-soft)" />
+  <rect x="20" y="18" width="162" height="244" rx="10" fill="none" stroke="#bae6fd" stroke-opacity="0.42" stroke-width="2" />
+  <circle cx="104" cy="110" r="44" fill="#e0f2fe" fill-opacity="0.14" />
+  <polyline points="86,98 72,110 86,122" fill="none" stroke="#e0f2fe" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <polyline points="122,98 136,110 122,122" fill="none" stroke="#e0f2fe" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="110" y1="92" x2="98" y2="128" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round" />
+  <rect x="44" y="184" width="120" height="10" rx="5" fill="#e0f2fe" fill-opacity="0.9" />
+  <rect x="60" y="204" width="88" height="7" rx="3.5" fill="#bae6fd" fill-opacity="0.72" />
+  <rect x="74" y="220" width="60" height="6" rx="3" fill="#bae6fd" fill-opacity="0.45" />
+</svg>

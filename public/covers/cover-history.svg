@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 280" width="200" height="280">
+  <defs>
+    <linearGradient id="bg-history" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c2d12" />
+      <stop offset="55%" stop-color="#b45309" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+    <linearGradient id="spine-history" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#451a03" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#451a03" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="200" height="280" rx="14" fill="url(#bg-history)" />
+  <rect width="22" height="280" fill="url(#spine-history)" />
+  <rect x="20" y="18" width="162" height="244" rx="10" fill="none" stroke="#fef3c7" stroke-opacity="0.45" stroke-width="2" />
+  <circle cx="104" cy="112" r="44" fill="#fffbeb" fill-opacity="0.14" stroke="#fef3c7" stroke-opacity="0.5" stroke-width="1.5" />
+  <path d="M104 76l28 24-28 24-28-24z" fill="none" stroke="#fef3c7" stroke-width="2.2" />
+  <circle cx="104" cy="100" r="9" fill="#fef3c7" fill-opacity="0.85" />
+  <rect x="44" y="184" width="120" height="10" rx="5" fill="#fef3c7" fill-opacity="0.88" />
+  <rect x="62" y="204" width="84" height="7" rx="3.5" fill="#fde68a" fill-opacity="0.72" />
+  <rect x="74" y="220" width="60" height="6" rx="3" fill="#fde68a" fill-opacity="0.45" />
+</svg>

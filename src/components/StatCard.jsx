@@ -1,10 +1,15 @@
 import { Icon } from './Icons';
 
 export function StatCard({ title, value, note, tone = 'primary', icon }) {
-  const formattedValue = new Intl.NumberFormat('en-US').format(value);
+  const formattedValue =
+    typeof value === 'number'
+      ? new Intl.NumberFormat('en-US').format(value)
+      : value;
 
   return (
     <article className={`stat-card stat-card--${tone}`}>
+      <div className="stat-card__facet" aria-hidden="true" />
+      <div className="stat-card__ring" aria-hidden="true" />
       <div className="stat-card__top">
         <div className="stat-card__meta">
           <p className="stat-card__title">{title}</p>
